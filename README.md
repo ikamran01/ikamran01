@@ -1,69 +1,38 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=00E5C8&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Kamran+Ahmad+%F0%9F%91%8B;Frontend+Developer+from+India;ReactJS+%7C+MongoDB+%7C+Next.js;Building+the+Web%2C+One+Component+at+a+Time" />
-</h1>
+# Kamran Ahmad
 
-<p align="center">
-  <a href="https://linkedin.com/in/ikamran01"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/ikamran01"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://dev.to/ikamran01"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
-  <a href="mailto:kamranahmad452@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+**Frontend engineer at Capgemini.** I build React and Next.js interfaces for enterprise apps, and I build tools with Claude on the side.
 
----
+- At Capgemini I built a library of 20+ reusable UI components that cut design-to-development handoff time by about 30%
+- Before that, almost two years in production support taught me how real systems break, and that's what I design against now
+- Anthropic certified: Claude Certified Architect, Developer and Associate (Foundations)
+- I write about JavaScript and React on [dev.to](https://dev.to/ikamran01)
 
-## 🧑‍💻 About Me
+Open to Frontend, React and Full-Stack roles in Delhi NCR or hybrid.
 
-```js
-const kamran = {
-  role:       "Frontend Developer",
-  location:   "India 🇮🇳",
-  focus:      ["ReactJS", "MongoDB", "Next.js"],
-  learning:   ["React Native", "TypeScript", "AWS"],
-  askMeAbout: ["React", "MongoDB", "UI/UX"],
-  contact:    "kamranahmad452@gmail.com",
-};
-```
+## Featured project
 
----
+### [PerfLens](https://github.com/ikamran01/perflens): React performance review with Claude
 
-## 🚀 Tech Stack
+Paste a React component and get a ranked list of what makes it re-render or slow down, plus a fixed version of the code. As a GitHub Action, it reviews every pull request that touches `.jsx` or `.tsx` files and keeps one comment with the results up to date.
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink?style=flat-square&logo=SASS&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white)
+- Next.js 16 App Router, TypeScript, Tailwind CSS v4, Claude API
+- Streams the review as Claude writes it. The API key never reaches the browser
+- GitHub Action that reads the PR diff, so the review focuses on the changed lines
+- Unit and end-to-end tests that run the action against fake GitHub and Claude servers
 
-**Backend & DB**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+## Writing
 
-**Cloud & Tools**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0CC1F3?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+- [Bad Practices in JavaScript](https://dev.to/ikamran01/bad-pratices-in-javascript-2213)
+- [Boost React Performance: Reduce Re-renders and Optimize State](https://dev.to/ikamran01/boost-react-performance-reduce-re-renders-optimize-state-8ga)
+- [Enhancing Asynchronous JavaScript: From Callbacks to Promises and async/await](https://dev.to/ikamran01/enhancing-asynchronous-javascript-from-callbacks-to-promises-asyncawait-and-beyond-4cn1)
+- [Secure Your API Like a Pro: 4 Essential Practices](https://dev.to/ikamran01/secure-your-api-like-a-pro-4-essential-practices-with-real-examples-4h0i)
 
----
+## Stack
 
-## 📊 GitHub Stats
+**Daily:** JavaScript (ES6+), TypeScript, React, Next.js, Tailwind CSS, REST APIs, Git
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ikamran01&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikamran01&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+**Also:** Node.js, MongoDB, MySQL, AWS (S3, EC2), Java, Docker, Bootstrap, Sass, Figma, Claude API
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ikamran01&theme=tokyonight&hide_border=true" />
-</p>
+## Contact
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ikamran01&style=flat-square&color=00e5c8" />
-  <em>"Code is poetry — every function tells a story."</em>
-</p>
+[LinkedIn](https://www.linkedin.com/in/ikamran01/) · [dev.to](https://dev.to/ikamran01) · [Twitter](https://twitter.com/ikamran01) · [Email](mailto:kamranahmad452@gmail.com)
