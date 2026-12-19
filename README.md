@@ -61,11 +61,11 @@ Paste a React component and get a ranked list of what makes it re-render or slow
 ## ✍️ Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [WhatsApp appointment reminders that don&#39;t double-send, skip, or wake people at 3 AM](https://dev.to/ikamran01/whatsapp-appointment-reminders-that-dont-double-send-skip-or-wake-people-at-3-am-n3c)
 - [🚀 Boost React Performance: Reduce Re-renders &amp; Optimize State](https://dev.to/ikamran01/boost-react-performance-reduce-re-renders-optimize-state-8ga)
 - [🚀 Boost React Performance: Reduce Re-renders &amp; Optimize State](https://dev.to/ikamran01/boost-react-performance-reduce-re-renders-optimize-state-d6e)
 - [API Testing Cheatsheet: A Comprehensive Guide for Developers](https://dev.to/ikamran01/api-testing-cheatsheet-a-comprehensive-guide-for-developers-7l2)
 - [Must know API security](https://dev.to/ikamran01/must-know-api-security-j3a)
-- [Secure Your API Like a Pro: 4 Essential Practices with Real Examples](https://dev.to/ikamran01/secure-your-api-like-a-pro-4-essential-practices-with-real-examples-4h0i)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>This list updates itself every day from my dev.to feed.</sub>
